@@ -1,0 +1,42 @@
+body {
+    background-color: bisque;
+    text-align: center;
+
+}
+
+#header {
+    font-size: 40px;
+    text-decoration: underline 2px;
+
+    
+}
+
+#header-2 {
+    font-size: 30px;
+
+}
+
+#image {
+    background-color: burlywood;
+}
+
+#image-2{
+    width: 900px;
+    height: 900px;
+
+    object-fit: contain;
+
+}
+
+.highlight-2{
+    font-size: 30px;
+    
+}
+
+ul{ 
+    
+    
+    padding-right: 400px;
+    padding-left: 400px;
+
+}
